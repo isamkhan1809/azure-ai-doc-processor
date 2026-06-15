@@ -40,18 +40,18 @@ Built for enterprise-scale document automation: invoices, contracts, research pa
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    Azure AI Document Processor                   │
-│                                                                  │
+│                    Azure AI Document Processor                  │
+│                                                                 │
 │  ┌──────────────┐   Blob Upload   ┌─────────────────────────┐   │
 │  │   CLI Tool   │ ──────────────► │  Azure Blob Storage     │   │
 │  │  upload.py   │                 │  [documents-input]      │   │
 │  └──────────────┘                 └────────────┬────────────┘   │
 │                                                │ BlobTrigger    │
 │                                                ▼                │
-│                                  ┌─────────────────────────┐   │
-│                                  │   Azure Function         │   │
-│                                  │   process_document/      │   │
-│                                  └────────────┬────────────┘   │
+│                                  ┌─────────────────────────┐    │
+│                                  │   Azure Function        │    │
+│                                  │   process_document/     │    │
+│                                  └────────────┬────────────┘    │
 │                                               │                 │
 │                          ┌────────────────────┼──────────────┐  │
 │                          ▼                    ▼              ▼  │
